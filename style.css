@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.text-2{
+    width: 1440px;
+    height: 58px;
+    top: 50px;
+    text-align: center;
+    margin-left: 280px  ;
+}
+
+.container{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28.98px;
+}
+
+.p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28.98px;
+}
